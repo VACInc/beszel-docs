@@ -70,6 +70,7 @@ function sidebarGuide(): DefaultTheme.SidebarItem[] {
 			collapsed: false,
 			items: [
 				{ text: "Additional Disks", link: "additional-disks" },
+				{ text: "Alerts", link: "alerts" },
 				{ text: "Compiling", link: "compiling" },
 				{ text: "Environment Variables", link: "environment-variables" },
 				{ text: "GPU Monitoring", link: "gpu" },
